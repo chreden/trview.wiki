@@ -1,7 +1,8 @@
 Here's what I've been able to figure out so far about the TRA level format.
 This is just the 010 Editor binary template file for now.
 
-`struct FileHeader
+```
+struct FileHeader
 {
     byte    unknown[0x810];
     byte    enic[4];                            // ENIC header
@@ -77,4 +78,4 @@ FileHeader  fileHeader;
 Objects     objects;
 FSkip(-4);
 Mysteries   mysteries;
-`
+```
