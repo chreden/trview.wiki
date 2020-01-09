@@ -1,5 +1,12 @@
 The items window shows the items in the current level and allows you to investigate their properties and create routes based on them.
 
+## Opening the Items Window
+The items window can be opened by:
+* Pressing Ctrl-I
+* Selecting Windows->Items on the viewer toolbar
+
+There is no imposed limit on the number of windows you can have open.
+
 ## Items List
 The items list displays the items in the current level, optionally filtered by the currently selected room. Items can be selected in the items list and the details for that item will be displayed on the right panel of the items window. If the 'Sync Item' option is enabled, selecting the item will also select the item in the viewer.
 
