@@ -25,4 +25,4 @@ All options are specific to each window. You can have multiple windows open with
   * Automatically change the selected item in the viewer if an item is selected in the items window.
 
 ## Other
-* Collapsing the right panel
+The right panel can be collapsed or expanded by clicking the <</>> button in the top right of the left panel.
