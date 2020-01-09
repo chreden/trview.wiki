@@ -1,4 +1,4 @@
-The items window shows the items in the current level and allows you to investigate their properties and create routes based on them.
+The items window shows the items in the current level and allows you to add them to routes and investigate their properties.
 
 ## Opening the Items Window
 The items window can be opened by:
