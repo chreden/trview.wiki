@@ -1,4 +1,4 @@
 Welcome to the trview wiki!
 
 # Using trview
-[Items Window](Items Window)
+[[Items Window|https://github.com/chreden/trview/wiki/Items-Window]]
