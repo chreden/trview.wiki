@@ -1,3 +1,5 @@
+The items window shows the items in the current level and allows you to investigate their properties and create routes based on them.
+
 ## Items List
 The items list displays the items in the current level, optionally filtered by the currently selected room. Items can be selected in the items list and the details for that item will be displayed on the right panel of the items window. If the 'Sync Item' option is enabled, selecting the item will also select the item in the viewer.
 
@@ -25,4 +27,4 @@ All options are specific to each window. You can have multiple windows open with
   * Automatically change the selected item in the viewer if an item is selected in the items window.
 
 ## Other
-The right panel can be collapsed or expanded by clicking the <</>> button in the top right of the left panel.
+The right panel can be collapsed or expanded by clicking the '<<' or '>>' button in the top right of the left panel.
