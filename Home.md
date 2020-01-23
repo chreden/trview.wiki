@@ -4,3 +4,5 @@ Welcome to the trview wiki!
 [[Items Window|https://github.com/chreden/trview/wiki/Items-Window]]
 
 [[Route Window|https://github.com/chreden/trview/wiki/Route-Window]]
+
+[[Triggers Window|https://github.com/chreden/trview/wiki/Triggers-Window]]
