@@ -34,7 +34,7 @@ All options are specific to each window. You can have multiple windows open with
 * Track Room - If enabled this window will filter the triggers list to only show those triggers that are in the currently selected room in the viewer.
 * Sync Trigger - If enabled this window will:
   * Automatically select and display details for the trigger that is selected in the viewer.
-  * Automatically change the selected trigger in the viewer if a trigger is selected in the items window.
+  * Automatically change the selected trigger in the viewer if a trigger is selected in the triggers window.
 
 ## Other
 The right panel can be collapsed or expanded by clicking the '<<' or '>>' button in the top right of the left panel.
