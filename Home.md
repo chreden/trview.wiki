@@ -6,3 +6,5 @@ Welcome to the trview wiki!
 [[Route Window|https://github.com/chreden/trview/wiki/Route-Window]]
 
 [[Triggers Window|https://github.com/chreden/trview/wiki/Triggers-Window]]
+
+[[Rooms Window|https://github.com/chreden/trview/wiki/Rooms-Window]]
