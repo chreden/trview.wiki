@@ -10,4 +10,4 @@ Welcome to the trview wiki!
 [[Rooms Window|https://github.com/chreden/trview/wiki/Rooms-Window]]
 
 # Dev Section
-[[Tests Needed|https://github.com/chreden/trview.wiki/Tests-Needed]]
+[[Tests Needed|https://github.com/chreden/trview/wiki/Tests-Needed]]
